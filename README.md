@@ -8,9 +8,9 @@ Aspiring self-taught Software-developer
 
 **About me**
 
-- 💼 Unemployed University Student
+- 💼 University Student
 
-- 📈 19 Years Of Age
+- 📈 23 Years Of Age
 
 - ❤️ FrontEnd / BackEnd / React / WebDesign / Python / ..
 
